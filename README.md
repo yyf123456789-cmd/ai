@@ -9,7 +9,7 @@
 | Project | Stack | Focus |
 |---|---|---|
 | [Java Data Integration Demo](./portfolio/java-data-integration) | Java 17, Spring Boot, H2, Maven | REST API、数据校验、幂等与重复请求保护、自动化测试 |
-| [Oracle SQL Tuning Case](./portfolio/oracle-sql-tuning) | Oracle SQL, PL/SQL | 执行计划、索引、统计信息、查询优化分析 |
+| [Oracle SQL Tuning Case](./portfolio/oracle-sql-tuning) / [日本語](./portfolio/oracle-sql-tuning/README.ja.md) | Oracle SQL, PL/SQL | 执行计划、索引、统计信息、查询优化分析 |
 | [CSV Reconciliation Tool](./portfolio/csv-reconciliation) | Python 3.11+, pandas | CSV 对账、差异分类、报告导出、单元测试 |
 | [Media Sync Simulator](./portfolio/real-world-cases/demos/media-sync) | Python 3.11+ | SHA-256 文件校验、重复识别、传输额度控制 |
 | [Legacy Encoding Diagnostic](./portfolio/real-world-cases/demos/legacy-encoding) | Python 3.11+ | UTF-8、CP932、Shift_JIS 等编码诊断 |
