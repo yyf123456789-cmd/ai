@@ -9,6 +9,10 @@
 3. [バッチ処理におけるデータ差分調査・CSV照合](./03-batch-data-reconciliation.md)
 4. [既存システムの障害調査・互換性問題への対応](./04-legacy-system-troubleshooting.md)
 
+## 関連するデモプロジェクト
+
+[匿名化事例に対応する独立デモコード一覧](../demos/README.md)。すべて架空データを使用しており、実際の顧客システムのソースコードではありません。
+
 ## 主な技術領域
 
 Java、C#、Oracle、SQL / PL/SQL、REST API、バッチ処理、CSV連携、ログ分析、既存システム保守。
