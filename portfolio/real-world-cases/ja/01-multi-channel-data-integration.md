@@ -104,4 +104,4 @@ flowchart TD
 
 ## 関連するデモコード
 
-[Java Data Integration Demo](../../../java-data-integration/README.md)：リクエスト検証、業務キーによる重複登録防止、DB 一意制約を示す独立した REST API サンプルです。実際の顧客システムのソースコードではありません。
+[Java Data Integration Demo](../../java-data-integration/README.md)：リクエスト検証、業務キーによる重複登録防止、DB 一意制約を示す独立した REST API サンプルです。実際の顧客システムのソースコードではありません。
