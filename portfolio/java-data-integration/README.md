@@ -1,5 +1,7 @@
 # Java Data Integration Demo
 
+**日本語版：** [Java Data Integration Demo（日本語）](./README.ja.md)
+
 **技术栈**：Java 17、Spring Boot 3、Spring Web、Bean Validation、Spring Data JPA、H2、Maven
 
 ## 场景
