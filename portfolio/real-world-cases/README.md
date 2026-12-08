@@ -13,6 +13,8 @@
 
 ## Cases
 
+**日本語版：** [日本語の事例一覧](./ja/README.md)
+
 1. [多渠道业务数据连携与发布流程维护](./01-multi-channel-data-integration.md)
 2. [图片与全景资源同步问题调查](./02-media-sync-investigation.md)
 3. [批处理数据差异与 CSV 对账分析](./03-batch-data-reconciliation.md)
