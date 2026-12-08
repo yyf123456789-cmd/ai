@@ -1,5 +1,7 @@
 # CSV Reconciliation Tool
 
+**日本語版：** [CSV Reconciliation Tool（日本語）](./README.ja.md)
+
 **技术栈**：Python 3.11+、pandas
 
 ## 功能
