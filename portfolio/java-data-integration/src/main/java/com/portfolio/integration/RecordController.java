@@ -5,7 +5,9 @@ import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
+import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
@@ -22,30 +24,30 @@ public class RecordController {
     }
 
     @PostMapping
-    @ResponseStatus(HttpStatus.CREATED)
-    public Map<String, Object> create(@Valid @RequestBody CreateRecordRequest request) {
+    public ResponseEntity<Map<String, Object>> create(
+            @Valid @RequestBody CreateRecordRequest request) {
         if (repository.existsByExternalId(request.externalId())) {
-            return Map.of(
+            return ResponseEntity.ok(Map.of(
                 "status", "DUPLICATE",
                 "externalId", request.externalId(),
-                "message", "A record with this externalId already exists."
-            );
+                "message", "The request was already processed."
+            ));
         }
 
         try {
             IntegrationRecord saved = repository.saveAndFlush(
                 new IntegrationRecord(request.externalId(), request.name(), request.amount())
             );
-            return Map.of(
+            return ResponseEntity.status(HttpStatus.CREATED).body(Map.of(
                 "status", "CREATED",
                 "id", saved.getId(),
                 "externalId", saved.getExternalId(),
                 "receivedAt", saved.getReceivedAt().toString()
-            );
-        } catch (org.springframework.dao.DataIntegrityViolationException ex) {
-            // The database unique constraint is the final guard against concurrent duplicates.
+            ));
+        } catch (DataIntegrityViolationException ex) {
+            // The database unique constraint protects against concurrent duplicate requests.
             throw new ResponseStatusException(HttpStatus.CONFLICT,
-                "Duplicate externalId. Retry with the original request key.", ex);
+                "Duplicate externalId. Retry using the original request key.", ex);
         }
     }
 
