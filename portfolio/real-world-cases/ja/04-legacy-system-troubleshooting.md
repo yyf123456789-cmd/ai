@@ -97,3 +97,7 @@ flowchart TD
     H --> I[正常系・異常系の回帰確認]
     I --> J[調査結果と再発防止策を記録]
 ```
+
+## 関連するデモコード
+
+[Legacy Encoding Diagnostic](../demos/legacy-encoding/README.md)：UTF-8、CP932、Shift_JIS などの候補文字コードについて、デコード可否と round-trip を確認する読み取り専用ツールです。元ファイルは変更しません。
