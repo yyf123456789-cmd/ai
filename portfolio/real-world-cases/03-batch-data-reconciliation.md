@@ -112,3 +112,7 @@ flowchart TD
     K --> L
     L --> M[复核差异并定位产生阶段]
 ```
+
+## 对应演示代码
+
+[CSV Reconciliation Tool](../csv-reconciliation/README.md)：可运行的 CSV 主键对账工具，支持新增、缺失、字段变化分类，并包含自动化测试。
