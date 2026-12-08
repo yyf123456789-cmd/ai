@@ -1,5 +1,7 @@
 # Legacy Encoding Diagnostic
 
+**日本語版：** [Legacy Encoding Diagnostic（日本語）](./README.ja.md)
+
 **技术栈：** Python 3.11+（仅标准库）
 
 ## 目标
