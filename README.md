@@ -11,7 +11,7 @@
 | [Java Data Integration Demo](./portfolio/java-data-integration) | Java 17, Spring Boot, H2, Maven | REST API、数据校验、幂等处理、批次结果 |
 | [Oracle SQL Tuning Case](./portfolio/oracle-sql-tuning) | Oracle SQL, PL/SQL | 执行计划、索引、统计信息、查询优化 |
 | [CSV Reconciliation Tool](./portfolio/csv-reconciliation) | Python 3.11+, pandas | CSV 对账、差异分类、报告导出 |
-| [Anonymized Real-World Cases](./portfolio/real-world-cases) | Java、C#、Oracle、SQL、API、Batch | 多渠道数据连携、媒体同步、批处理对账、既有系统故障调查 |
+| [Anonymized Real-World Cases](./portfolio/real-world-cases) / [日本語版](./portfolio/real-world-cases/ja/README.md) | Java、C#、Oracle、SQL、API、Batch | 多渠道数据连携、媒体同步、批处理对账、既有系统故障调查 |
 
 ## Engineering Focus
 
