@@ -1,0 +1,1 @@
+Synthetic image payload B. This is a text fixture, not an actual image.
