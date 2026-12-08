@@ -2,7 +2,7 @@
 
 中日企业软件开发与系统维护作品集。以 Java、Oracle、Python 为核心，展示企业系统集成、数据库分析和数据处理能力。
 
-> **说明**：本仓库为独立演示项目，所有业务名称、字段、数据均为虚构或合成内容，不包含任何雇主、客户或生产环境资料。项目持续完善中；请以各子项目 README 中的实现状态为准。
+> **说明**：本仓库包含独立演示项目，以及经过匿名化和抽象化处理的真实工作类型案例。演示项目使用虚构业务和合成数据；真实案例不包含雇主、客户、生产环境资料、内部源代码或敏感配置。项目持续完善中，请以各子项目 README 中的实现状态为准。
 
 ## Projects
 
@@ -11,6 +11,7 @@
 | [Java Data Integration Demo](./portfolio/java-data-integration) | Java 17, Spring Boot, H2, Maven | REST API、数据校验、幂等处理、批次结果 |
 | [Oracle SQL Tuning Case](./portfolio/oracle-sql-tuning) | Oracle SQL, PL/SQL | 执行计划、索引、统计信息、查询优化 |
 | [CSV Reconciliation Tool](./portfolio/csv-reconciliation) | Python 3.11+, pandas | CSV 对账、差异分类、报告导出 |
+| [Anonymized Real-World Cases](./portfolio/real-world-cases) | Java、C#、Oracle、SQL、API、Batch | 多渠道数据连携、媒体同步、批处理对账、既有系统故障调查 |
 
 ## Engineering Focus
 
@@ -18,6 +19,7 @@
 - Oracle SQL / PL/SQL 开发及性能分析
 - CSV / Excel 数据转换、检查与自动化
 - 批处理可靠性：幂等、重试、日志、对账
+- 多系统数据流追踪、故障分层定位和跨团队协作
 
 ## Repository Structure
 
@@ -26,6 +28,7 @@ portfolio/
   java-data-integration/
   oracle-sql-tuning/
   csv-reconciliation/
+  real-world-cases/
 ```
 
 ## Contact
@@ -34,4 +37,4 @@ portfolio/
 
 ## Disclaimer
 
-本仓库中的代码仅用于技术展示和学习，不构成生产环境部署方案。生产使用前应补充认证授权、密钥管理、审计、监控、备份、容量与安全测试。
+本仓库中的代码仅用于技术展示和学习，不构成生产环境部署方案。生产使用前应补充认证授权、密钥管理、审计、监控、备份、容量与安全测试。真实项目案例仅描述通用工作类型和问题解决方法，不代表公开原项目代码或客户内部资料。
