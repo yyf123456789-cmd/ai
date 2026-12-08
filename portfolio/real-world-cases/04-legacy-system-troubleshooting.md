@@ -97,3 +97,7 @@ flowchart TD
     H --> I[执行正常及异常场景回归测试]
     I --> J[记录调查结果与预防措施]
 ```
+
+## 对应演示代码
+
+[Legacy Encoding Diagnostic](./demos/legacy-encoding/README.md)：只读检查 UTF-8、CP932、Shift_JIS 等候选编码的解码与 round-trip 结果。工具不会修改原始文件，也不会仅凭 round-trip 结果断言唯一正确编码。
