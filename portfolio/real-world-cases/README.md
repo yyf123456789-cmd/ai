@@ -20,6 +20,10 @@
 3. [批处理数据差异与 CSV 对账分析](./03-batch-data-reconciliation.md)
 4. [既有系统故障调查与兼容性问题处理](./04-legacy-system-troubleshooting.md)
 
+## 对应演示代码
+
+[查看四个案例对应的独立演示项目](./demos/README.md)。演示代码使用虚构数据，不是实际客户系统源码。
+
 ## 技术领域
 
 Java / C# 既有系统、Oracle、SQL / PL/SQL、REST API、批处理、CSV 数据交换、外部系统连携、日志分析、故障切分与跨团队协调。
