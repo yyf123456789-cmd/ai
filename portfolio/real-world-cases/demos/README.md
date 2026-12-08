@@ -6,7 +6,7 @@
 |---|---|---|
 | 多渠道数据连携 | [Java Data Integration](../../java-data-integration/README.md) | Java 17、Spring Boot、JPA、H2 |
 | 图片与全景资源同步 | [Media Sync Simulator](./media-sync/README.md) | Python、SHA-256、CSV、批次额度 |
-| 批处理数据差异与 CSV 对账 | [CSV Reconciliation Tool](../../csv-reconciliation/README.md) | Python、pandas、CSV |
+| 批处理数据差异与 CSV 对账 | [CSV Reconciliation Tool](../../csv-reconciliation/README.md) | Python、pandas |
 | 既有系统故障与编码兼容 | [Legacy Encoding Diagnostic](./legacy-encoding/README.md) | Python、Unicode、CP932、Shift_JIS |
 
 ## 运行与验证
