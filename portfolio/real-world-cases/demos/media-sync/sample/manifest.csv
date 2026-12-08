@@ -1,0 +1,4 @@
+asset_id,path,expected_sha256
+DEMO-IMAGE-001,./sample/files/image-a.txt,
+DEMO-IMAGE-002,./sample/files/image-b.txt,
+DEMO-IMAGE-003,./sample/files/not-found.txt,
