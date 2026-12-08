@@ -112,3 +112,7 @@ flowchart TD
     K --> L
     L --> M[差分を確認し発生箇所を調査]
 ```
+
+## 関連するデモコード
+
+[CSV Reconciliation Tool](../../../csv-reconciliation/README.md)：主キーを用いて追加・欠落・項目差異を分類する CSV 照合ツールです。自動テストも用意しています。
