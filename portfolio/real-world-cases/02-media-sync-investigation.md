@@ -111,3 +111,7 @@ flowchart TD
     K --> M
     L --> M
 ```
+
+## 对应演示代码
+
+[Media Sync Simulator](./demos/media-sync/README.md)：使用合成文件清单演示 SHA-256 校验、重复资源识别、缺失文件处理和单次发送额度控制。该示例不连接真实外部平台。
