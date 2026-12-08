@@ -1,5 +1,7 @@
 # Oracle SQL Tuning Case
 
+**日本語版：** [Oracle SQL チューニング事例](./README.ja.md)
+
 **技术栈**：Oracle SQL、PL/SQL、执行计划分析
 
 ## Scenario
