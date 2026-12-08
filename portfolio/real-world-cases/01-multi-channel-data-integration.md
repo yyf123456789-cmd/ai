@@ -102,4 +102,4 @@ flowchart TD
 
 ## 对应演示代码
 
-[Java Data Integration Demo](../../java-data-integration/README.md)：独立编写的 REST 数据接入示例，展示请求校验、业务唯一键、重复请求处理和数据库约束。它是通用模拟项目，不是实际客户系统源码。
+[Java Data Integration Demo](../java-data-integration/README.md)：独立编写的 REST 数据接入示例，展示请求校验、业务唯一键、重复请求处理和数据库约束。它是通用模拟项目，不是实际客户系统源码。
