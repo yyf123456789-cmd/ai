@@ -113,3 +113,7 @@ flowchart TD
     K --> M
     L --> M
 ```
+
+## 関連するデモコード
+
+[Media Sync Simulator](../demos/media-sync/README.md)：SHA-256 検証、重複リソース検出、ファイル欠落、1 回の処理上限を合成データで確認する Python サンプルです。外部サービスには接続しません。
